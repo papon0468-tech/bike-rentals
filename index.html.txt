@@ -1,0 +1,115 @@
+<!-- Popular Bikes -->
+<div class="container py-5">
+
+    <h2 class="text-center fw-bold mb-5">Popular Bikes</h2>
+
+    <div class="row g-4">
+
+        <!-- Bike 1 -->
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card h-100 shadow-lg border-0">
+
+                <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    style="height:250px; object-fit:cover;">
+
+                <div class="card-body">
+
+                    <h4>Royal Enfield Classic 350</h4>
+
+                    <p class="text-muted">
+                        349cc • Petrol • Manual
+                    </p>
+
+                    <ul class="list-unstyled">
+                        <li>✔ Helmet Included</li>
+                        <li>✔ Unlimited KM</li>
+                        <li>✔ Fully Insured</li>
+                    </ul>
+
+                    <h3 class="text-primary">₹1200 <small>/ Day</small></h3>
+
+                    <a href="login.html" class="btn btn-warning w-100 mt-2">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bike 2 -->
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card h-100 shadow-lg border-0">
+
+                <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    style="height:250px; object-fit:cover;">
+
+                <div class="card-body">
+
+                    <h4>KTM Duke 390</h4>
+
+                    <p class="text-muted">
+                        390cc • Petrol • ABS
+                    </p>
+
+                    <ul class="list-unstyled">
+                        <li>✔ Helmet Included</li>
+                        <li>✔ High Performance</li>
+                        <li>✔ GPS Tracking</li>
+                    </ul>
+
+                    <h3 class="text-primary">₹1800 <small>/ Day</small></h3>
+
+                    <a href="login.html" class="btn btn-warning w-100 mt-2">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bike 3 -->
+        <div class="col-lg-4 col-md-6">
+
+            <div class="card h-100 shadow-lg border-0">
+
+                <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=700&q=80"
+                    class="card-img-top"
+                    style="height:250px; object-fit:cover;">
+
+                <div class="card-body">
+
+                    <h4>Yamaha R15 V4</h4>
+
+                    <p class="text-muted">
+                        155cc • Petrol • ABS
+                    </p>
+
+                    <ul class="list-unstyled">
+                        <li>✔ Helmet Included</li>
+                        <li>✔ Sport Bike</li>
+                        <li>✔ Excellent Mileage</li>
+                    </ul>
+
+                    <h3 class="text-primary">₹900 <small>/ Day</small></h3>
+
+                    <a href="login.html" class="btn btn-warning w-100 mt-2">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
